@@ -18,3 +18,4 @@
 - [HTTP-сервер для раздачи файлов](/bd/Docker/HTTP-server/README.md)
 - [Jira](/bd/Docker/Jira/README.md)
 - [cAdvisor](/bd/Docker/cAdvisor/README.md)
+- [File-sharing service](/bd/Docker/File-sharing%20service/)
