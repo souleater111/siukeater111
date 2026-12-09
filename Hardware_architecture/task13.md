@@ -12,23 +12,10 @@
 
 **Ответ:** 1.
 
----
-
-## Задача 2
-
-**Дано:** $(X > 4) \vee \neg(X > 1) \vee (X > 4)$, при $X = 0$.
-**Решение:**
-
-- Выражение полностью идентично Задаче 1, так как знак $\neg$ означает инверсию (отрицание);
-- Подставим значение переменной: ложь $\vee \neg$ ложь $\vee$ ложь;
-- Вычислим отрицание: ложь $\vee$ истина $\vee$ ложь;
-- Получаем итоговое значение: истина.
-
-**Ответ:** утверждение истинно.
 
 ---
 
-## Задача 3 (Высказывание)
+## Задача 2 (Высказывание)
 
 **Дано:** «Число делится на 6, если оно делится одновременно и на 2, и на 4».
 **Решение:**
@@ -45,41 +32,32 @@
 
 ## Задача 3 (Формула)
 
-**Дано:** $(\overline{Y} \wedge \overline{(X \wedge \overline{Z})}) \leftrightarrow (Z \wedge X \vee Y)$.
-**Решение:**
+![asd](2.jpg)
 
-- Раскрываем инверсию в левой части по закону Де Моргана: $\overline{(X \wedge \overline{Z})} = \overline{X} \vee Z$;
-- Получаем выражение для левой части: $\overline{Y} \wedge (\overline{X} \vee Z)$;
-- Учитывая приоритеты логических операций, правая часть имеет вид: $(Z \wedge X) \vee Y$;
-- Полное эквивалентное выражение: $(\overline{Y} \wedge (\overline{X} \vee Z)) \leftrightarrow ((Z \wedge X) \vee Y)$.
-
-**Ответ:** $(\overline{Y} \wedge (\overline{X} \vee Z)) \leftrightarrow ((Z \wedge X) \vee Y)$.
-
+![asd](photo.jpg)
 ---
 
 ## Задача 4
 
-**Дано:** $(B \vee \overline{A}) \wedge (B \wedge A) \wedge B$.
-**Решение:**
+### Задача 4
 
-- Перегруппируем члены конъюнкции (сочетательный закон): $((B \vee \overline{A}) \wedge B) \wedge A \wedge B$;
-- Применим закон поглощения к первой скобке: $(B \vee \overline{A}) \wedge B = B$;
-- Выражение принимает упрощенный вид: $B \wedge A \wedge B$;
-- Применим закон идемпотентности ($B \wedge B = B$): $B \wedge A$.
-
-**Ответ:** $B \wedge A$.
+*  (B ∨ ¬A) ∧ (B ∧ A) ∧ B
+* (B ∧ B ∧ A) ∨ (¬A ∧ B ∧ A)
+* (B ∧ A) ∨ (A ∧ ¬A ∧ B)
+* (B ∧ A) ∨ (0 ∧ B)
+* (B ∧ A) ∨ 0
+* **B ∧ A**
 
 ---
 
-## Задача 5: построение таблицы истинности
+## Задача 5
 
-**Дано:** $((X \wedge Y) \vee (\overline{Y} \leftrightarrow \overline{X})) \vee \overline{(X \vee Y)}$.
+ \( ((X \land Y) \lor (\overline{Y} \leftrightarrow \overline{X})) \lor \overline{(X \lor Y)} \)
 
-| $X$ | $Y$ | $\overline{X}$ | $\overline{Y}$ | $X \wedge Y$ | $\overline{Y} \leftrightarrow \overline{X}$ | $(X \wedge Y) \vee (\overline{Y} \leftrightarrow \overline{X})$ | $\overline{X \vee Y}$ | Результат |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 0 | 0 | 1 | 1 | 0 | 1 | 1 | 1 | **1** |
-| 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | **0** |
-| 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | **0** |
-| 1 | 1 | 0 | 0 | 1 | 1 | 1 | 0 | **1** |
+\( \overline{(X \lor Y)} = \overline{X} \land \overline{Y} \)
 
-**Финальный ответ:** выражение не является тождественно истинным (принимает значение 0 при $X = 0, Y = 1$ и $X = 1, Y = 0$), упрощённый вид: $X \leftrightarrow Y$.
+\( \overline{Y} \leftrightarrow \overline{X} = (\overline{Y} \land \overline{X}) \lor (Y \land X) \)
+
+\( (X \land Y) \lor (X \land Y) \lor (\overline{X} \land \overline{Y}) \lor (\overline{X} \land \overline{Y}) \)
+
+\( (X \land Y) \lor (\overline{X} \land \overline{Y}) \)
