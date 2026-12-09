@@ -50,14 +50,15 @@
 
 ---
 
-## Задача 5
 
- \( ((X \land Y) \lor (\overline{Y} \leftrightarrow \overline{X})) \lor \overline{(X \lor Y)} \)
+### Задача 5
 
-\( \overline{(X \lor Y)} = \overline{X} \land \overline{Y} \)
+((X ∧ Y) ∨ (Ȳ ↔ X̄)) ∨ (X ∨ Y)̅
 
-\( \overline{Y} \leftrightarrow \overline{X} = (\overline{Y} \land \overline{X}) \lor (Y \land X) \)
+(X ∨ Y)̅ = X̄ ∧ Ȳ
 
-\( (X \land Y) \lor (X \land Y) \lor (\overline{X} \land \overline{Y}) \lor (\overline{X} \land \overline{Y}) \)
+Ȳ ↔ X̄ = (Ȳ ∧ X̄) ∨ (Y ∧ X)
 
-\( (X \land Y) \lor (\overline{X} \land \overline{Y}) \)
+(X ∧ Y) ∨ (X ∧ Y) ∨ (X̄ ∧ Ȳ) ∨ (X̄ ∧ Ȳ)
+
+(X ∧ Y) ∨ (X̄ ∧ Ȳ)
