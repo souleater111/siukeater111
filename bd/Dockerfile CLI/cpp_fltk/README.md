@@ -83,12 +83,16 @@ RUN mkdir build && cd build && \
 CMD ["./build/fltk_demo"]
 ```
 
+![alt text](image.png)
+
 ### 5. Сборка и запуск
 
 В командной строке, находясь в папке `cpp-fltk`, выполнить:
 ```shell
 docker build -t fltk-demo .
 ```
+![alt text](image-1.png)
+
 Создание и запуск контейнера в **Linux/WSL 2.0/Mac**
 ```shell
 xhost +local:docker
@@ -99,6 +103,8 @@ docker run -it --rm \
 ```
 Для завершения запущенного приложения выполните **Ctrl+C**
 
+![alt text](image-2.png)
+
 ### 6. Войти в контейнер для исследования
 ```shell
 docker run -it --entrypoint bash fltk-demo
@@ -108,6 +114,3 @@ docker run -it --entrypoint bash fltk-demo
 exit
 ```
 
-**Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
-
-> Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
