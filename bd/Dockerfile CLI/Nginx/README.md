@@ -18,6 +18,13 @@ my-website/
 cd .. && mkdir -p my-website && touch my-website/Dockerfile my-website/index.html && cd my-website
 ```
 
+![alt text](image.png)
+
+
+![alt text](image-1.png)
+
+
+
 Файл `index.html`:
 
 или
@@ -35,6 +42,8 @@ cd .. && mkdir -p my-website && touch my-website/Dockerfile my-website/index.htm
 </html>
 ```
 
+![alt text](image-2.png)
+
 Файл `Dockerfile`:
 ```dockerfile
 # Используем официальный легковесный образ Nginx
@@ -45,16 +54,22 @@ COPY index.html /usr/share/nginx/html/index.html
 EXPOSE 80
 ```
 
+![alt text](image-3.png)
+
 В командной строке, находясь в папке `my-website`, выполнить:
 ```shell
 docker build -t my-site .
 ```
 > Флаг `-t` задает имя образа
 
+![alt text](image-4.png)
+
 Создание и запуск контейнера:
 ```shell
 docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-site
 ```
+![alt text](image-5.png)
+
 Пояснение:
 * `-v "$(pwd)":/usr/share/nginx/html` — монтирует вашу текущую папку (где лежит `index.html`) в директорию, откуда **Nginx** берёт файлы.
 * `$(pwd)` в **Linux/macOS/Git Bash**; в **PowerShell** используйте `${PWD}`.
@@ -63,7 +78,7 @@ docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-sit
 
 [Откройте в браузере http://localhost:8081 для проверки](http://localhost:8081)
 
-![Скрин работы приложения в браузере](/content/Docker/Dockerfile/img/nginx.png)
+![alt text](image-6.png)
 
 Для изменения содержимого веб-страницы просто отредактируйте локальный `index.html` и обновите веб-страницу в браузере без перезапуска Docker-контейнера.
 
