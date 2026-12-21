@@ -8,7 +8,7 @@
 
 ## Задание 2
 
-![alt text](image-2.png)
+![alt text](image-10.png)
 
 ## Задание 3
 ![alt text](image-3.png)
@@ -35,4 +35,28 @@
 
 ![alt text](image-9.png)
 
-Ответ: Система булевых функций полна.
+ответ система НЕ полна (принадлежит T₀).
+
+## Задание 4
+
+
+$$
+F = x \lor (y \cdot z' \lor y \cdot z') \lor x' \cdot (y' \cdot z \lor y \cdot z')
+$$
+
+
+
+$$
+\begin{aligned}
+F &= x \lor yz' \lor x'y'z \lor x'yz' \\
+  &= x \lor yz' \lor x'y'z \\
+  &= x \lor yz' \lor y'z \\
+  &= x \lor y'z \lor yz'
+\end{aligned}
+$$
+
+**Ответ:** $F = x \lor y'z \lor yz'$
+
+![alt text](image-11.png)
+
+
