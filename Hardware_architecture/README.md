@@ -1,0 +1,2 @@
+- [Домашняя работа 1 ](/Hardware_architecture/1-13/README.md)
+- [Домашняя работа 2](/Hardware_architecture/2-13/README.md)

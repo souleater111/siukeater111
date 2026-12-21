@@ -13,6 +13,7 @@ hi
 - [Docker](/bd/docker.md)
 - [Docker_Cheat_Sheet](/bd/Docker_Cheat_Sheet.md)
 -----------------
+- [Архитектура аппаратных средств](/Hardware_architecture/README.md)
 - [docker lab](/bd/Docker/README.md)
 - [Dockerfile](/bd/Dockerfile%20CLI/README.md)
 -----------------
